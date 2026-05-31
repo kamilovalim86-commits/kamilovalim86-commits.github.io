@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KUKSI ROYAL | Настоящий Корейский Кук-си</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#8fe289",
+                        "surface-container-highest": "#353534",
+                        "on-surface-variant": "#d0c5af",
+                        "secondary-container": "#a00211",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed-dim": "#88d982",
+                        "surface-container": "#201f1f",
+                        "secondary-fixed": "#ffdad6",
+                        "on-surface": "#e5e2e1",
+                        "pearl-white": "#FAFAFA",
+                        "secondary-fixed-dim": "#ffb4ac",
+                        "outline-variant": "#4d4635",
+                        "surface-container-low": "#1c1b1b",
+                        "on-primary": "#3c2f00",
+                        "on-secondary": "#690007",
+                        "deep-black": "#0B0B0B",
+                        "on-error": "#690005",
+                        "surface-container-lowest": "#0e0e0e",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#a3f69c",
+                        "primary-fixed-dim": "#e9c349",
+                        "on-tertiary-fixed": "#002204",
+                        "background": "#131313",
+                        "primary-fixed": "#ffe088",
+                        "on-secondary-container": "#ffa9a0",
+                        "primary": "#f2ca50",
+                        "inverse-on-surface": "#313030",
+                        "korean-red": "#C62828",
+                        "primary-container": "#d4af37",
+                        "on-primary-container": "#554300",
+                        "surface-variant": "#353534",
+                        "surface-dim": "#131313",
+                        "jade-green": "#2E7D32",
+                        "on-primary-fixed": "#241a00",
+                        "secondary": "#ffb4ac",
+                        "outline": "#99907c",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-secondary-fixed": "#410003",
+                        "inverse-primary": "#735c00",
+                        "surface-container-high": "#2a2a2a",
+                        "tertiary-container": "#74c570",
+                        "on-tertiary": "#003909",
+                        "on-background": "#e5e2e1",
+                        "on-tertiary-container": "#005111",
+                        "surface": "#131313",
+                        "surface-bright": "#3a3939",
+                        "gold-leaf": "#D4AF37",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#574500",
+                        "inverse-surface": "#e5e2e1",
+                        "warm-beige": "#F5EFE6",
+                        "on-secondary-fixed-variant": "#93000e",
+                        "surface-tint": "#e9c349"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "container-max": "1440px",
+                        "margin-mobile": "24px",
+                        "unit": "8px",
+                        "margin-desktop": "80px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["EB Garamond"],
+                        "display-lg-mobile": ["EB Garamond"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "display-lg": ["EB Garamond"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-md": ["EB Garamond"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["60px", {"lineHeight": "68px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .glass-card {
+            background: rgba(250, 250, 250, 0.05);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 1px solid rgba(250, 250, 250, 0.1);
+        }
+        .luxury-gradient {
+            background: linear-gradient(to bottom, rgba(11, 11, 11, 0.4) 0%, rgba(11, 11, 11, 0.9) 100%);
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+        }
+        @keyframes subtle-drift {
+            from { transform: scale(1.0); }
+            to { transform: scale(1.1); }
+        }
+        .hero-zoom {
+            animation: subtle-drift 30s infinite alternate linear;
+        }
+        .lang-dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            right: 0;
+            min-width: 120px;
+            z-index: 100;
+        }
+        .lang-dropdown:hover .lang-dropdown-content {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-deep-black text-pearl-white selection:bg-gold-leaf selection:text-deep-black">
+<!-- Top Navigation -->
+<nav class="fixed top-4 left-1/2 -translate-x-1/2 w-[95%] xl:w-[90%] rounded-full border border-pearl-white/10 bg-deep-black/10 backdrop-blur-[30px] shadow-[0_0_20px_rgba(212,175,55,0.05)] z-50 flex justify-between items-center px-4 md:px-12 py-4">
+<div class="font-headline-md text-headline-md tracking-widest text-gold-leaf flex items-center gap-2">
+            KUKSI ROYAL
+        </div>
+<div class="hidden lg:flex gap-8 items-center">
+<a class="font-headline-md text-[18px] text-gold-leaf border-b border-gold-leaf pb-1" href="#">The Legacy</a>
+<a class="font-headline-md text-[18px] text-pearl-white hover:text-gold-leaf transition-colors duration-300" href="#">The Journey</a>
+<a class="font-headline-md text-[18px] text-pearl-white hover:text-gold-leaf transition-colors duration-300" href="#">Menu</a>
+<a class="font-headline-md text-[18px] text-pearl-white hover:text-gold-leaf transition-colors duration-300" href="#">Ingredients</a>
+<a class="font-headline-md text-[18px] text-pearl-white hover:text-gold-leaf transition-colors duration-300" href="#">Reservations</a>
+</div>
+<div class="flex items-center gap-4 md:gap-6">
+<!-- Language Switcher -->
+<div class="lang-dropdown relative group cursor-pointer py-2">
+<div class="flex items-center gap-2 font-label-caps text-label-caps text-pearl-white/70 group-hover:text-gold-leaf transition-colors">
+<span class="material-symbols-outlined text-[18px]">language</span>
+<span class="hidden sm:inline">RU</span>
+<span class="material-symbols-outlined text-[16px] opacity-50">expand_more</span>
+</div>
+<div class="lang-dropdown-content mt-2 pt-2 animate-in fade-in slide-in-from-top-2 duration-300">
+<div class="glass-card rounded-xl overflow-hidden py-2 shadow-2xl">
+<a class="flex items-center gap-3 px-5 py-3 hover:bg-gold-leaf/10 transition-colors" href="#">
+<span class="font-label-caps text-label-caps text-pearl-white hover:text-gold-leaf">EN — English</span>
+</a>
+<a class="flex items-center gap-3 px-5 py-3 bg-gold-leaf/5" href="#">
+<span class="font-label-caps text-label-caps text-gold-leaf">RU — Русский</span>
+</a>
+<a class="flex items-center gap-3 px-5 py-3 hover:bg-gold-leaf/10 transition-colors" href="#">
+<span class="font-label-caps text-label-caps text-pearl-white hover:text-gold-leaf">UZ — O'zbek</span>
+</a>
+</div>
+</div>
+</div>
+<button class="bg-gold-leaf text-deep-black px-4 md:px-6 py-2 rounded-[4px] font-label-caps text-label-caps hover:bg-transparent hover:text-gold-leaf border border-gold-leaf transition-all duration-300 whitespace-nowrap">Experience Now</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+<div class="absolute inset-0 z-0">
+<img alt="Hero Background" class="w-full h-full object-cover hero-zoom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2UQFKsD1kwpjAQrAI2ZMzahyIWBSYLDMRZyiHszwayLrYxLvAYXZPjtzQkOorLRsVNkoxvlXCPUIJbT2qRPB_28Do214HZpJWxJhTK0-4Sp2ZYn5zf3_J_OFQ6fRyDTsq3ZqdrTRT5OclSz-gc-rJW01qeqN3vdo_hTE0wKU7Aydncck_7OX_1D9KzQdqffqkyyRZOmmybRb5Z9OoI45emNO5QuTm-K584PWlZpvwYRm1y-DBhqzHiK5ZiGo1A2dIXLR2yroTjLSE"/>
+<div class="absolute inset-0 luxury-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-4 max-w-5xl">
+<span class="font-label-caps text-label-caps text-gold-leaf tracking-[0.3em] mb-6 block opacity-0 translate-y-4 animate-[fadeIn_1s_ease-out_forwards]">ИМПЕРАТОРСКОЕ НАСЛЕДИЕ</span>
+<h1 class="font-headline-xl text-headline-xl md:text-display-lg text-pearl-white mb-8 leading-tight opacity-0 translate-y-4 animate-[fadeIn_1s_ease-out_0.3s_forwards]">Настоящий Корейский <span class="text-gold-leaf italic">Кук-си</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-12 opacity-0 translate-y-4 animate-[fadeIn_1s_ease-out_0.6s_forwards]">Традиционный рецепт, передающий вкус и многовековую культуру Кореи в каждой детали оформления и балансе ингредиентов.</p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6 opacity-0 translate-y-4 animate-[fadeIn_1s_ease-out_0.9s_forwards]">
+<button class="w-full md:w-auto bg-gold-leaf text-deep-black px-10 py-4 rounded-[4px] font-label-caps text-label-caps tracking-widest hover:scale-105 transition-transform duration-300">СМОТРЕТЬ РЕЦЕПТ</button>
+<button class="w-full md:w-auto border border-pearl-white/30 text-pearl-white px-10 py-4 rounded-[4px] font-label-caps text-label-caps tracking-widest hover:border-gold-leaf hover:text-gold-leaf transition-all duration-300 group flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">play_circle</span> ВИДЕО ПРИГОТОВЛЕНИЕ
+                </button>
+<button class="w-full md:w-auto text-pearl-white/60 hover:text-gold-leaf font-label-caps text-label-caps tracking-widest transition-colors">ИСТОРИЯ БЛЮДА</button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 animate-bounce opacity-40">
+<span class="font-label-caps text-[10px] tracking-widest">SCROLL</span>
+<div class="w-[1px] h-12 bg-gold-leaf"></div>
+</div>
+</section>
+<!-- Story Section -->
+<section class="py-32 bg-deep-black relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-5 pointer-events-none">
+<svg class="w-full h-full fill-gold-leaf" viewbox="0 0 100 100">
+<path d="M0 0h10v10H0zM20 20h10v10H20zM40 40h10v10H40zM60 60h10v10H60zM80 80h10v10H80z" opacity=".2"></path>
+</svg>
+</div>
+<div class="max-w-7xl mx-auto px-6 md:px-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<div class="lg:col-span-5">
+<span class="font-label-caps text-label-caps text-gold-leaf mb-4 block">НАСЛЕДИЕ</span>
+<h2 class="font-headline-xl text-headline-xl text-pearl-white mb-10 leading-none">История Кук-си</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                        Кук-си — это не просто холодный суп, это симфония текстур и температур. Зародившись в сердцах корейских семей, это блюдо стало символом гостеприимства и кулинарного мастерства. 
+                    </p>
+<div class="w-20 h-1 bg-gold-leaf mb-12"></div>
+</div>
+<div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="glass-card p-10 group hover:border-gold-leaf/40 transition-all duration-500">
+<span class="font-headline-md text-gold-leaf/20 text-[64px] block mb-4 italic">01</span>
+<h3 class="font-headline-md text-headline-md text-pearl-white mb-4">Происхождение</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Древние корни блюда уходят в эпоху династии Чосон, где оно считалось деликатесом для особых случаев.</p>
+</div>
+<div class="glass-card p-10 group hover:border-gold-leaf/40 transition-all duration-500 lg:mt-12">
+<span class="font-headline-md text-gold-leaf/20 text-[64px] block mb-4 italic">02</span>
+<h3 class="font-headline-md text-headline-md text-pearl-white mb-4">Традиции</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Каждая семья хранит свой секрет "кукси-мури" — заправки, которая определяет характер всего блюда.</p>
+</div>
+<div class="glass-card p-10 group hover:border-gold-leaf/40 transition-all duration-500">
+<span class="font-headline-md text-gold-leaf/20 text-[64px] block mb-4 italic">03</span>
+<h3 class="font-headline-md text-headline-md text-pearl-white mb-4">Подача</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Ритуальная раскладка ингредиентов по кругу символизирует гармонию вселенной и пяти элементов.</p>
+</div>
+<div class="glass-card p-10 group hover:border-gold-leaf/40 transition-all duration-500 lg:mt-12">
+<span class="font-headline-md text-gold-leaf/20 text-[64px] block mb-4 italic">04</span>
+<h3 class="font-headline-md text-headline-md text-pearl-white mb-4">Любовь в мире</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Сегодня Кук-си признан шедевром здорового питания и любим гурманами от Сеула до Нью-Йорка.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Ingredients Showcase -->
+<section class="py-32 bg-surface-container-lowest relative">
+<div class="max-w-7xl mx-auto px-6 md:px-20">
+<div class="text-center mb-20">
+<span class="font-label-caps text-label-caps text-gold-leaf mb-4 block">ИНГРЕДИЕНТЫ</span>
+<h2 class="font-headline-xl text-headline-xl text-pearl-white">Искусство Баланса</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+<!-- Card: Broth -->
+<div class="glass-card p-8 flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full border border-gold-leaf/30 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-gold-leaf text-[32px]">water_drop</span>
+</div>
+<h4 class="font-headline-md text-[24px] text-pearl-white mb-3">Бульон</h4>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-70">Насыщенный, охлажденный, с идеальным балансом соевого соуса и уксуса.</p>
+</div>
+<!-- Card: Beef -->
+<div class="glass-card p-8 flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full border border-gold-leaf/30 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-gold-leaf text-[32px]">restaurant</span>
+</div>
+<h4 class="font-headline-md text-[24px] text-pearl-white mb-3">Говядина</h4>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-70">Тончайшие ломтики обжаренного мяса с ароматом чеснока.</p>
+</div>
+<!-- Card: Noodles -->
+<div class="glass-card p-8 flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full border border-gold-leaf/30 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-gold-leaf text-[32px]">styler</span>
+</div>
+<h4 class="font-headline-md text-[24px] text-pearl-white mb-3">Лапша</h4>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-70">Классическая пшеничная лапша, приготовленная al dente.</p>
+</div>
+<!-- Card: Vegetables -->
+<div class="glass-card p-8 flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full border border-gold-leaf/30 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-gold-leaf text-[32px]">eco</span>
+</div>
+<h4 class="font-headline-md text-[24px] text-pearl-white mb-3">Овощи</h4>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-70">Свежий огурец, редис и кимчи для хрустящей текстуры.</p>
+</div>
+<!-- Card: Egg -->
+<div class="glass-card p-8 flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full border border-gold-leaf/30 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-gold-leaf text-[32px]">egg</span>
+</div>
+<h4 class="font-headline-md text-[24px] text-pearl-white mb-3">Яичная нить</h4>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-70">Золотистый омлет, нарезанный тончайшей соломкой.</p>
+</div>
+</div>
+<div class="mt-24 rounded-xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)]">
+<img alt="Kuksi Ingredients Detail" class="w-full h-[600px] object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uiUUroDZQ6vV1hThUWNMzTZYJJW0k-4sY3i7ZtdZ4pcZa7ueljMsP_JOx1EPQdf9UjTMAq0W9zhkmfh4xMIX7VJ6Od405GpLVkMvYmH-2dk1UlMj-_xNC0dxvYYoVsA9VoeQMuqokGrynPEeXgwDwquwKLhNtT6B_JtoOaq5usWCGpvkOyy2-sffrfPJ1o1r3K61VeCOMADha8X-_rLqFR9PyKLCT7yJeWVkmxea5a_S6vYr48fLFJaTJ6i"/>
+</div>
+</div>
+</section>
+<!-- Reviews & FAQ -->
+<section class="py-32 bg-deep-black">
+<div class="max-w-7xl mx-auto px-6 md:px-20 grid grid-cols-1 lg:grid-cols-2 gap-24">
+<!-- Reviews -->
+<div>
+<span class="font-label-caps text-label-caps text-gold-leaf mb-4 block">ОТЗЫВЫ</span>
+<h2 class="font-headline-xl text-headline-xl text-pearl-white mb-12">Мнение Гурманов</h2>
+<div class="space-y-12">
+<div class="relative pl-12 border-l border-gold-leaf/20">
+<span class="material-symbols-outlined absolute top-0 left-0 text-gold-leaf/30 text-[40px]">format_quote</span>
+<p class="font-headline-md text-[20px] italic text-pearl-white mb-4 leading-relaxed">"Это лучший Кук-си, который я пробовал за пределами Сеула. Баланс кислого и соленого в бульоне просто божественен."</p>
+<cite class="font-label-caps text-label-caps text-gold-leaf not-italic tracking-widest">— АЛЕКСАНДР М., КРИТИК</cite>
+</div>
+<div class="relative pl-12 border-l border-gold-leaf/20">
+<span class="material-symbols-outlined absolute top-0 left-0 text-gold-leaf/30 text-[40px]">format_quote</span>
+<p class="font-headline-md text-[20px] italic text-pearl-white mb-4 leading-relaxed">"Подача блюда — настоящее визуальное удовольствие. Вкус полностью соответствует эстетике. 10 из 10."</p>
+<cite class="font-label-caps text-label-caps text-gold-leaf not-italic tracking-widest">— ЕЛЕНА В., ГУРМАН</cite>
+</div>
+</div>
+</div>
+<!-- FAQ -->
+<div>
+<span class="font-label-caps text-label-caps text-gold-leaf mb-4 block">ВОПРОСЫ</span>
+<h2 class="font-headline-xl text-headline-xl text-pearl-white mb-12">Частые вопросы</h2>
+<div class="space-y-4">
+<details class="group glass-card overflow-hidden transition-all duration-300" open="">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<h5 class="font-headline-md text-[20px] text-pearl-white">Можно ли сделать блюдо вегетарианским?</h5>
+<span class="material-symbols-outlined text-gold-leaf group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 font-body-md text-on-surface-variant leading-relaxed">
+                            Да, мы предлагаем версию с копченым тофу вместо говядины и грибным бульоном, сохраняя всю палитру вкусов.
+                        </div>
+</details>
+<details class="group glass-card overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<h5 class="font-headline-md text-[20px] text-pearl-white">Насколько острое это блюдо?</h5>
+<span class="material-symbols-outlined text-gold-leaf group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 font-body-md text-on-surface-variant leading-relaxed">
+                            Острота регулируется индивидуально при подаче с помощью нашей фирменной заправки "чимчи".
+                        </div>
+</details>
+<details class="group glass-card overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<h5 class="font-headline-md text-[20px] text-pearl-white">Какое время приготовления?</h5>
+<span class="material-symbols-outlined text-gold-leaf group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 font-body-md text-on-surface-variant leading-relaxed">
+                            Подготовка ингредиентов занимает около 2 часов, но сборка блюда в ресторане происходит за считанные минуты.
+                        </div>
+</details>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-deep-black border-t border-pearl-white/10">
+<div class="max-w-7xl mx-auto px-6 md:px-20 py-20 flex flex-col items-center gap-12">
+<div class="font-headline-md text-headline-md text-gold-leaf tracking-[0.2em]">KUKSI ROYAL</div>
+<div class="flex flex-col items-center gap-4">
+<a class="font-body-lg text-pearl-white hover:text-gold-leaf transition-colors" href="tel:+998999721389">+998 999 721 389</a>
+<a class="font-body-lg text-pearl-white hover:text-gold-leaf transition-colors" href="https://t.me/haydarali_sambo" target="_blank">@haydarali_sambo</a>
+</div>
+<div class="flex flex-wrap justify-center gap-8 md:gap-16">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-pearl-white transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-pearl-white transition-colors" href="#">Terms of Service</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-pearl-white transition-colors" href="#">Press Inquiries</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-pearl-white transition-colors" href="#">Global Locations</a>
+</div>
+<p class="font-label-caps text-[10px] text-on-surface-variant/40 tracking-[0.3em] text-center uppercase">
+                © 2024 KUKSI ROYAL. A CINEMATIC CULINARY HERITAGE.
+            </p>
+</div>
+</footer>
+<script>
+        // Smooth scroll reveal for sections
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+
+        // Parallax effect on scroll
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero-zoom');
+            if (hero) {
+                hero.style.transform = `scale(${1 + scrolled * 0.0002}) translateY(${scrolled * 0.1}px)`;
+            }
+        });
+    </script>
+</body></html>
